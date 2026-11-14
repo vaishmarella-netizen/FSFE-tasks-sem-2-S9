@@ -1,0 +1,130 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Timetable</title>
+
+    <style>
+        body {
+            background-color: lightblue;
+            text-align: center;
+            font-family: Arial;
+        }
+
+        h1 {
+            color: darkblue;
+        }
+
+        a {
+            color: blue;
+            font-size: 20px;
+        }
+
+        table {
+            width: 100%;
+            border: 3px solid black;
+            border-spacing: 2px;
+        }
+
+        th {
+            background-color: yellow;
+            padding: 15px;
+            font-size: 20px;
+        }
+
+        td {
+            background-color: lightblue;
+            border: 1px solid black;
+            padding: 15px;
+            font-size: 20px;
+        }
+
+        .lunch {
+            background-color: orange;
+            font-weight: bold;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <h1>Student Timetable</h1>
+
+    <a href="https://www.google.com" target="_blank">
+        Visit Google
+    </a>
+
+    <h2>Weekly Timetable</h2>
+
+    <table border="1">
+
+        <tr>
+            <th>Day</th>
+            <th>Period 1</th>
+            <th>Period 2</th>
+            <th>Period 3</th>
+            <th>Lunch</th>
+            <th>Period 4</th>
+            <th>Period 5</th>
+        </tr>
+
+        <tr>
+            <td><b>Monday</b></td>
+            <td>Java</td>
+            <td>HTML</td>
+            <td>CSS</td>
+            <td class="lunch" rowspan="6">Lunch Break</td>
+            <td>DBMS</td>
+            <td>Java Lab</td>
+        </tr>
+
+        <tr>
+            <td><b>Tuesday</b></td>
+            <td>CSS</td>
+            <td>Java</td>
+            <td>OS</td>
+            <td>DBMS</td>
+            <td>HTML</td>
+        </tr>
+
+        <tr>
+            <td><b>Wednesday</b></td>
+            <td>Java</td>
+            <td>OS</td>
+            <td>HTML</td>
+            <td>CSS</td>
+            <td>Lab</td>
+        </tr>
+
+        <tr>
+            <td><b>Thursday</b></td>
+            <td>DBMS</td>
+            <td>Java</td>
+            <td>CSS</td>
+            <td>OS</td>
+            <td>HTML</td>
+        </tr>
+
+        <tr>
+            <td><b>Friday</b></td>
+            <td>OS</td>
+            <td>HTML</td>
+            <td>Java</td>
+            <td>Lab</td>
+            <td>DBMS</td>
+        </tr>
+
+        <tr>
+            <td><b>Saturday</b></td>
+            <td>HTML</td>
+            <td>CSS</td>
+            <td>DBMS</td>
+            <td>Java</td>
+            <td>Sports</td>
+        </tr>
+
+    </table>
+
+</body>
+</html>
